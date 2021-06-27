@@ -6,6 +6,7 @@ TODO: Provide link to the right page.
 2. **Monitor** - Monitor reliablitiy and safety of networks in real-time.
 3. **Adapt** - Fix errors rapidly and mitigate failures. 
 
+TODO: Add integration diagram.
 
 To sign up, create an account at: https://world.nuronlabs.com.
 
