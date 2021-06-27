@@ -9,6 +9,6 @@ The NuronWorld APIs seamlessly plug into proprietary training, evaluation and de
 
 The API enables management of location-specific data, models, training and deployment using the following abstractions:
 - Layer
-    A collection of geofences over a geographic boundary (e.g. City, Country, Neighborhood). Multiple layers may be specified over any particular geographic boundary for different purposes (e.g. Urban street vs. Freeway operation, Agent type, Task type, etc.).
+    - A collection of geofences over a geographic boundary (e.g. City, Country, Neighborhood). Multiple layers may be specified over any particular geographic boundary for different purposes (e.g. Urban street vs. Freeway operation, Agent type, Task type, etc.).
 - Geofence
-    A bounded section within a layer that contains a location-specific model. Each geofence can be independently adapted and monitored for safety.
+    - A bounded section within a layer that contains a location-specific model. Each geofence can be independently adapted and monitored for safety.
