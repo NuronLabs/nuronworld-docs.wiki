@@ -35,6 +35,7 @@
 [monitor]: https://github.com/NuronLabs/nuronworld-docs/wiki/Monitor
 [evaluations]: https://github.com/NuronLabs/nuronworld-docs/wiki/Evaluations
 [subpopulations]: https://github.com/NuronLabs/nuronworld-docs/wiki/Subpopulations
+[uncertainty]: https://github.com/NuronLabs/nuronworld-docs/wiki/Uncertainty
 [anomaly_detection]: https://github.com/NuronLabs/nuronworld-docs/wiki/AnomalyDetection
 [adapt]: https://github.com/NuronLabs/nuronworld-docs/wiki/Adapt
 [finetuning]: https://github.com/NuronLabs/nuronworld-docs/wiki/Finetuning
