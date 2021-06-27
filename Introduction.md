@@ -12,23 +12,23 @@ To sign up, create an account at: https://world.nuronlabs.com.
 The latest version of the NuronWorld API can be found at: https://world.nuronlabs.com/api/v1
 
 This wiki will describe the components of the platform and various features provided in the API.
-- 1. Introduction
+- Introduction
     - 1.1 Why location-specific networks?
     - 1.2 Manage
-        1.2.1 Layer
-        1.2.2 Geofence
-        1.2.3 Training
-        1.2.4 Deployment
+        - 1.2.1 Layer
+        - 1.2.2 Geofence
+        - 1.2.3 Training
+        - 1.2.4 Deployment
     - 1.3 Monitor
-        1.3.1 Evaluations
-        1.3.2 Subpopulations
-        1.3.3 Uncertainty
-        1.3.4 Anomaly detection
+        - 1.3.1 Evaluations
+        - 1.3.2 Subpopulations
+        - 1.3.3 Uncertainty
+        - 1.3.4 Anomaly detection
     - 1.4 Adapt
-        1.4.1 Finetuning
-        1.4.2 Calibration
-        1.4.3 Architecture Search
-- 2. API
+        - 1.4.1 Finetuning
+        - 1.4.2 Calibration
+        - 1.4.3 Architecture Search
+- API
     - 2.1 Authentication
     - 2.2 Features (Add snippets.)
     - 2.3 Clients
