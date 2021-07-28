@@ -1,0 +1,3 @@
+Finetuning a model on data from your target distribution is the simplest way to adapt a model to a specific geography. However, this task is not easy in practice and there are several challenges associated with it.
+
+The data contained in the geofence may not be sufficient to train an unbiased model. The NuronWorld platform enables the expansion of these datasets by finding data in your entire world dataset that matches the distribution of the data in the geofence. This way, the model can be customized to the target distribution without sacrificing reliability. A good evaluation dataset can also be built this way (with addition verification from a human rater).
